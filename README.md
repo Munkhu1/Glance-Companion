@@ -7,7 +7,7 @@ It comes in two parts that work together:
 - **Glance Music**: the plugin that runs on your glasses (get it from the EvenHub store)
 - **Glance Companion**: a small Android app that reads what your phone is playing and passes it to the plugin
 
-The plugin can't see your phone's media on its own, so you need both.
+The plugin can't see your phone's media on its own, so you need both. Plugin works for Android only.
 
 ## Setup
 
