@@ -1,8 +1,8 @@
 {
   "companion": {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "releaseUrl": "https://github.com/Munkhu1/Glance-Companion/releases/latest",
-    "notes": "Added HUD templates, update checker keybind change and more."
+    "notes": "Stop feature"
   },
   "plugin": {
     "version": "1.7.0",
