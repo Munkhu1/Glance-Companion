@@ -14,7 +14,7 @@ The plugin can't see your phone's media on its own, so you need both. Plugin wor
 1. Install **Glance Companion** from the [latest release](https://github.com/Munkhu1/Glance-Companion/releases/latest) (APK, Android 8.0 or newer).
 2. Open it and allow notification access. Android requires this for any app that reads what's playing. Allow the notification permission too if it asks.
 3. Set battery usage for the app to "Unrestricted". The app has a shortcut for this. Without it, Android tends to shut the app down in the background and the glasses lose connection.
-4. Install **Glance Music** from the EvenHub store and open it on your glasses.
+4. Install **Glance Media** from the EvenHub store and open it on your glasses.
 5. Play something on your phone. It should show up on the HUD within a second or so.
 
 Everything between the phone and the plugin stays on your phone.
