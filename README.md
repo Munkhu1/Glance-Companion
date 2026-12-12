@@ -1,10 +1,10 @@
-# Glance Music
+# Glance Media
 
 A small music HUD and remote for Even Realities glasses (G1/G2). It shows what's playing at the top of your view and lets you control it with taps and swipes on the glasses or the ring, so you don't have to take your phone out.
 
 It comes in two parts that work together:
 
-- **Glance Music**: the plugin that runs on your glasses (get it from the EvenHub store)
+- **Glance Media**: the plugin that runs on your glasses (get it from the EvenHub store)
 - **Glance Companion**: a small Android app that reads what your phone is playing and passes it to the plugin
 
 The plugin can't see your phone's media on its own, so you need both. Plugin works for Android only.
