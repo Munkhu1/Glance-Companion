@@ -1,8 +1,8 @@
 {
   "companion": {
-    "version": "1.5.1",
+    "version": "1.5.2",
     "releaseUrl": "https://github.com/Munkhu1/Glance-Companion/releases/latest",
-    "notes": "Stop feature"
+    "notes": "Added: Optimizations"
   },
   "plugin": {
     "version": "1.7.0",
