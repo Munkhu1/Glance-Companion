@@ -5,8 +5,8 @@
     "notes": "Added: Optimizations"
   },
   "plugin": {
-    "version": "1.7.0",
+    "version": "1.7.2",
     "minCompanionVersion": "1.4.0",
-    "notes": "Added HUD templates, update checker keybind change and more."
+    "notes": "Added: Optimizations"
   }
 }
